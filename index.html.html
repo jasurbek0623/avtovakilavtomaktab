@@ -1,0 +1,2577 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avtovakil Avtomaktabi — Shayxontohur filiali | "B" toifa kurslari</title>
+    <meta name="description" content="Avtovakil avtomaktabi (Shayxontohur filiali). Toshkent shahri, Shayxontohur tumani, Qurilish ko'chasi, 9. Yangi yil aksiyasi: 5 500 000 so'm va bo'lib to'lash imkoniyati.">
+
+    <!-- Telegram WebApp SDK (agar Telegram ichida ochilsa moslashadi, tashqarida xato bermaydi) -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+    <!-- 100% Mustaqil ichki CSS (hech qanday tashqi CDN talab qilmaydi) -->
+    <style>
+        :root {
+            --bg-page: #f4f6fa;
+            --bg-surface: #ffffff;
+            --bg-soft: #eef2f7;
+            --navy-950: #060b16;
+            --navy-900: #0b132b;
+            --navy-800: #162242;
+            --navy-700: #243561;
+            --amber-300: #fcd34d;
+            --amber-400: #fbbf24;
+            --amber-500: #f59e0b;
+            --amber-600: #d97706;
+            --emerald-600: #059669;
+            --emerald-100: #d1fae5;
+            --rose-600: #e11d48;
+            --rose-100: #ffe4e6;
+            --sky-600: #0284c7;
+            --sky-500: #0ea5e9;
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --text-light: #cbd5e1;
+            --border-light: #e2e8f0;
+            --border-dark: rgba(255, 255, 255, 0.14);
+            --radius-sm: 10px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+            --shadow-sm: 0 4px 14px rgba(11, 19, 43, 0.06);
+            --shadow-md: 0 12px 30px rgba(11, 19, 43, 0.10);
+            --shadow-lg: 0 22px 50px rgba(6, 11, 22, 0.22);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.55;
+            color: var(--text-main);
+            background-color: var(--bg-page);
+            overflow-x: hidden;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button, input, select {
+            font-family: inherit;
+        }
+
+        button {
+            cursor: pointer;
+            border: none;
+            background: none;
+        }
+
+        /* SVG ikonka yordamchi sinflari */
+        .icon {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+            vertical-align: middle;
+        }
+
+        .icon-sm {
+            width: 16px;
+            height: 16px;
+        }
+
+        .icon-lg {
+            width: 26px;
+            height: 26px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+            padding-left: 16px;
+            padding-right: 16px;
+        }
+
+        @media (min-width: 640px) {
+            .container {
+                padding-left: 24px;
+                padding-right: 24px;
+            }
+        }
+
+        /* Yuqori aksiya banneri */
+        .promo-banner {
+            background: linear-gradient(90deg, #f59e0b 0%, #fbbf24 50%, #f59e0b 100%);
+            color: var(--navy-950);
+            padding: 10px 14px;
+            font-size: 13px;
+            font-weight: 600;
+            text-align: center;
+        }
+
+        .promo-banner-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .promo-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: var(--navy-950);
+            color: var(--amber-400);
+            padding: 3px 10px;
+            border-radius: 999px;
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+
+        .promo-link {
+            font-weight: 800;
+            text-decoration: underline;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        /* Navigatsiya paneli */
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 40;
+            background: rgba(11, 19, 43, 0.97);
+            border-bottom: 1px solid var(--border-dark);
+            color: #ffffff;
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 74px;
+            gap: 12px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .brand-logo {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, var(--amber-400), var(--amber-600));
+            color: var(--navy-950);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 6px 18px rgba(245, 158, 11, 0.3);
+        }
+
+        .brand-name {
+            display: block;
+            font-size: 19px;
+            font-weight: 900;
+            letter-spacing: -0.02em;
+            line-height: 1.05;
+            color: #ffffff;
+        }
+
+        .brand-sub {
+            display: block;
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--amber-400);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-top: 3px;
+        }
+
+        .nav-links {
+            display: none;
+            align-items: center;
+            gap: 24px;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-light);
+        }
+
+        .nav-links a:hover {
+            color: var(--amber-400);
+        }
+
+        @media (min-width: 960px) {
+            .nav-links {
+                display: flex;
+            }
+        }
+
+        .header-actions {
+            display: none;
+            align-items: center;
+            gap: 14px;
+        }
+
+        @media (min-width: 640px) {
+            .header-actions {
+                display: flex;
+            }
+        }
+
+        .header-phone {
+            text-align: right;
+            line-height: 1.25;
+        }
+
+        .header-phone span {
+            display: block;
+            font-size: 11px;
+            color: #94a3b8;
+        }
+
+        .header-phone strong {
+            font-size: 14px;
+            font-weight: 800;
+            color: #ffffff;
+        }
+
+        .header-phone:hover strong {
+            color: var(--amber-400);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 20px;
+            border-radius: 12px;
+            font-size: 14px;
+            font-weight: 700;
+            transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-1px);
+        }
+
+        .btn-amber {
+            background: var(--amber-500);
+            color: var(--navy-950);
+            box-shadow: 0 8px 20px rgba(245, 158, 11, 0.25);
+        }
+
+        .btn-amber:hover {
+            background: var(--amber-400);
+        }
+
+        .btn-navy {
+            background: var(--navy-900);
+            color: #ffffff;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .btn-navy:hover {
+            background: var(--navy-800);
+        }
+
+        .btn-telegram {
+            background: rgba(14, 165, 233, 0.18);
+            color: #ffffff;
+            border: 1px solid rgba(56, 189, 248, 0.4);
+        }
+
+        .btn-telegram:hover {
+            background: rgba(14, 165, 233, 0.3);
+        }
+
+        .btn-light-soft {
+            background: var(--bg-soft);
+            color: var(--navy-900);
+        }
+
+        .btn-light-soft:hover {
+            background: var(--navy-900);
+            color: #ffffff;
+        }
+
+        .btn-full {
+            width: 100%;
+        }
+
+        .btn-lg {
+            padding: 15px 24px;
+            font-size: 15px;
+            border-radius: 14px;
+        }
+
+        .menu-toggle {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 42px;
+            height: 42px;
+            border-radius: 11px;
+            background: rgba(255, 255, 255, 0.08);
+            color: #ffffff;
+        }
+
+        @media (min-width: 960px) {
+            .menu-toggle {
+                display: none;
+            }
+        }
+
+        .mobile-menu {
+            display: none;
+            background: var(--navy-900);
+            border-top: 1px solid var(--border-dark);
+            padding: 14px 16px 22px;
+        }
+
+        .mobile-menu.open {
+            display: block;
+        }
+
+        .mobile-menu a {
+            display: block;
+            padding: 10px 12px;
+            border-radius: 10px;
+            color: #e2e8f0;
+            font-weight: 600;
+            font-size: 15px;
+        }
+
+        .mobile-menu a:hover {
+            background: rgba(255, 255, 255, 0.06);
+            color: var(--amber-400);
+        }
+
+        .mobile-menu-cta {
+            margin-top: 12px;
+            padding-top: 12px;
+            border-top: 1px solid var(--border-dark);
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        /* Hero qismi */
+        .hero {
+            background: linear-gradient(155deg, var(--navy-950) 0%, var(--navy-900) 58%, var(--navy-800) 100%);
+            color: #ffffff;
+            padding: 44px 0 64px;
+        }
+
+        @media (min-width: 960px) {
+            .hero {
+                padding: 64px 0 80px;
+            }
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 36px;
+            align-items: center;
+        }
+
+        @media (min-width: 960px) {
+            .hero-grid {
+                grid-template-columns: 7fr 5fr;
+                gap: 44px;
+            }
+        }
+
+        .location-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 7px 14px;
+            border-radius: 999px;
+            background: rgba(245, 158, 11, 0.14);
+            border: 1px solid rgba(245, 158, 11, 0.35);
+            color: var(--amber-300);
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        .hero h1 {
+            margin: 18px 0 14px;
+            font-size: 32px;
+            line-height: 1.15;
+            font-weight: 900;
+            letter-spacing: -0.025em;
+            color: #ffffff;
+        }
+
+        @media (min-width: 640px) {
+            .hero h1 {
+                font-size: 44px;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .hero h1 {
+                font-size: 48px;
+            }
+        }
+
+        .hero h1 .highlight {
+            color: var(--amber-400);
+        }
+
+        .hero-desc {
+            margin: 0 0 22px;
+            color: #cbd5e1;
+            font-size: 16px;
+            max-width: 620px;
+        }
+
+        .price-box {
+            background: rgba(6, 11, 22, 0.72);
+            border: 1px solid rgba(251, 191, 36, 0.45);
+            border-radius: var(--radius-md);
+            padding: 20px;
+            max-width: 560px;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .price-box-top {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+        }
+
+        .promo-tag {
+            display: inline-block;
+            background: rgba(16, 185, 129, 0.16);
+            color: #6ee7b7;
+            border: 1px solid rgba(110, 231, 183, 0.3);
+            padding: 4px 10px;
+            border-radius: 8px;
+            font-size: 12px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .price-row {
+            display: flex;
+            align-items: baseline;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .price-new {
+            font-size: 32px;
+            font-weight: 900;
+            color: #ffffff;
+        }
+
+        .price-new small {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--amber-400);
+        }
+
+        .price-old {
+            font-size: 15px;
+            color: #94a3b8;
+            text-decoration: line-through;
+        }
+
+        .installment-pill {
+            background: rgba(245, 158, 11, 0.14);
+            border: 1px solid rgba(245, 158, 11, 0.35);
+            border-radius: 12px;
+            padding: 10px 14px;
+            text-align: center;
+        }
+
+        .installment-pill span {
+            display: block;
+            font-size: 11px;
+            color: var(--amber-300);
+        }
+
+        .installment-pill strong {
+            display: block;
+            font-size: 14px;
+            font-weight: 800;
+            color: #ffffff;
+            margin-top: 2px;
+        }
+
+        .price-note {
+            margin: 12px 0 0;
+            font-size: 12px;
+            color: #94a3b8;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 22px;
+        }
+
+        @media (min-width: 540px) {
+            .hero-cta-group {
+                flex-direction: row;
+                flex-wrap: wrap;
+            }
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin-top: 28px;
+            padding-top: 22px;
+            border-top: 1px solid var(--border-dark);
+            max-width: 520px;
+        }
+
+        .hero-stat-val {
+            font-size: 26px;
+            font-weight: 900;
+            line-height: 1.1;
+        }
+
+        .hero-stat-lbl {
+            font-size: 12px;
+            color: #94a3b8;
+            margin-top: 4px;
+        }
+
+        /* Hero o'ng taraf: tezkor ariza kartasi */
+        .hero-card {
+            background: var(--bg-surface);
+            color: var(--text-main);
+            border-radius: var(--radius-lg);
+            padding: 26px 22px;
+            box-shadow: var(--shadow-lg);
+            position: relative;
+        }
+
+        @media (min-width: 640px) {
+            .hero-card {
+                padding: 32px;
+            }
+        }
+
+        .card-badge {
+            position: absolute;
+            top: -12px;
+            right: 22px;
+            background: var(--emerald-600);
+            color: #ffffff;
+            font-size: 11px;
+            font-weight: 800;
+            padding: 5px 12px;
+            border-radius: 999px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .hero-card h2 {
+            margin: 0;
+            font-size: 22px;
+            font-weight: 900;
+            color: var(--navy-900);
+        }
+
+        .hero-card p.sub {
+            margin: 6px 0 20px;
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        .form-label {
+            display: block;
+            font-size: 12px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: #334155;
+            margin-bottom: 6px;
+        }
+
+        .form-label-lg {
+            display: block;
+            font-size: 14px;
+            font-weight: 800;
+            color: var(--navy-900);
+            margin-bottom: 8px;
+        }
+
+        .input-wrap {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .input-icon {
+            position: absolute;
+            left: 14px;
+            color: #64748b;
+            pointer-events: none;
+            display: flex;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 13px 14px;
+            border-radius: 12px;
+            border: 1px solid #cbd5e1;
+            background: #f8fafc;
+            color: var(--text-main);
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .form-control.has-icon {
+            padding-left: 40px;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--amber-500);
+            background: #ffffff;
+            box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2);
+        }
+
+        .hero-card-foot {
+            margin-top: 18px;
+            padding-top: 14px;
+            border-top: 1px solid var(--border-light);
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+
+        .hero-card-foot a {
+            font-weight: 800;
+            color: var(--navy-900);
+        }
+
+        /* Umumiy bo'lim stillari */
+        .section {
+            padding: 60px 0;
+        }
+
+        @media (min-width: 960px) {
+            .section {
+                padding: 84px 0;
+            }
+        }
+
+        .section-white {
+            background: var(--bg-surface);
+        }
+
+        .section-soft {
+            background: var(--bg-page);
+            border-top: 1px solid var(--border-light);
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 48px;
+        }
+
+        .eyebrow {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--amber-600);
+        }
+
+        .section-title {
+            margin: 8px 0 12px;
+            font-size: 28px;
+            font-weight: 900;
+            color: var(--navy-900);
+            letter-spacing: -0.02em;
+            line-height: 1.2;
+        }
+
+        @media (min-width: 640px) {
+            .section-title {
+                font-size: 36px;
+            }
+        }
+
+        .section-sub {
+            margin: 0;
+            font-size: 15px;
+            color: var(--text-muted);
+        }
+
+        /* Afzalliklar kartalari */
+        .grid-4 {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        @media (min-width: 600px) {
+            .grid-4 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .grid-4 {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 24px;
+            }
+        }
+
+        .feature-card {
+            background: #f8fafc;
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-lg);
+            padding: 26px 22px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-4px);
+            background: var(--bg-surface);
+            border-color: var(--amber-400);
+            box-shadow: var(--shadow-md);
+        }
+
+        .feature-icon {
+            width: 52px;
+            height: 52px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 18px;
+        }
+
+        .feature-card h3 {
+            margin: 0 0 10px;
+            font-size: 19px;
+            font-weight: 800;
+            color: var(--navy-900);
+        }
+
+        .feature-card p {
+            margin: 0;
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        /* Guruhlar va Tariflar */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 24px;
+            align-items: stretch;
+        }
+
+        @media (min-width: 960px) {
+            .grid-3 {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 28px;
+            }
+        }
+
+        .plan-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-lg);
+            padding: 28px 24px;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+        }
+
+        .plan-card.featured {
+            background: var(--navy-900);
+            color: #ffffff;
+            border: 2px solid var(--amber-500);
+            box-shadow: var(--shadow-lg);
+        }
+
+        @media (min-width: 960px) {
+            .plan-card.featured {
+                transform: translateY(-10px);
+            }
+        }
+
+        .popular-ribbon {
+            position: absolute;
+            top: -13px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(90deg, var(--amber-400), var(--amber-500));
+            color: var(--navy-950);
+            font-size: 11px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 4px 14px;
+            border-radius: 999px;
+            white-space: nowrap;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .plan-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 12px;
+        }
+
+        .plan-badge {
+            padding: 4px 12px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .plan-card h3 {
+            margin: 0;
+            font-size: 22px;
+            font-weight: 900;
+        }
+
+        .plan-card.featured h3 {
+            color: #ffffff;
+        }
+
+        .plan-card p.plan-desc {
+            margin: 6px 0 0;
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        .plan-card.featured p.plan-desc {
+            color: var(--text-light);
+        }
+
+        .plan-price-block {
+            margin: 20px 0;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .plan-card.featured .plan-price-block {
+            border-bottom-color: var(--border-dark);
+        }
+
+        .plan-amount {
+            font-size: 32px;
+            font-weight: 900;
+            color: var(--navy-900);
+            margin-top: 2px;
+        }
+
+        .plan-card.featured .plan-amount {
+            color: var(--amber-400);
+        }
+
+        .plan-amount small {
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .installment-tag {
+            display: inline-block;
+            margin-top: 8px;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 8px;
+            background: var(--emerald-100);
+            color: var(--emerald-600);
+        }
+
+        .plan-card.featured .installment-tag {
+            background: rgba(16, 185, 129, 0.16);
+            color: #6ee7b7;
+        }
+
+        .plan-list {
+            list-style: none;
+            margin: 0 0 24px;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 11px;
+            font-size: 14px;
+        }
+
+        .plan-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        /* Qo'shimcha tezkor/ekspress guruh bloki */
+        .express-banner {
+            margin-top: 28px;
+            background: var(--bg-surface);
+            border: 1px solid var(--border-light);
+            border-left: 5px solid var(--amber-500);
+            border-radius: var(--radius-md);
+            padding: 20px 22px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .express-banner h4 {
+            margin: 0 0 4px;
+            font-size: 17px;
+            font-weight: 800;
+            color: var(--navy-900);
+        }
+
+        .express-banner p {
+            margin: 0;
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        /* Bo'lib to'lash kalkulyatori */
+        .calc-box {
+            background: linear-gradient(135deg, var(--navy-900) 0%, var(--navy-800) 55%, var(--navy-950) 100%);
+            color: #ffffff;
+            border-radius: var(--radius-lg);
+            padding: 28px 22px;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--border-dark);
+        }
+
+        @media (min-width: 768px) {
+            .calc-box {
+                padding: 44px;
+            }
+        }
+
+        .calc-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 32px;
+            align-items: center;
+        }
+
+        @media (min-width: 960px) {
+            .calc-grid {
+                grid-template-columns: 7fr 5fr;
+                gap: 40px;
+            }
+        }
+
+        .calc-box h2 {
+            margin: 12px 0 10px;
+            font-size: 26px;
+            font-weight: 900;
+            color: #ffffff;
+        }
+
+        @media (min-width: 640px) {
+            .calc-box h2 {
+                font-size: 32px;
+            }
+        }
+
+        .calc-box p {
+            margin: 0;
+            color: var(--text-light);
+            font-size: 15px;
+        }
+
+        .slider-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .slider-val {
+            color: var(--amber-400);
+            font-size: 18px;
+            font-weight: 900;
+        }
+
+        input[type="range"].calc-slider {
+            width: 100%;
+            height: 8px;
+            border-radius: 999px;
+            background: var(--navy-950);
+            accent-color: var(--amber-500);
+            cursor: pointer;
+        }
+
+        .slider-scale {
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            color: #94a3b8;
+            margin-top: 6px;
+        }
+
+        .months-group {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            max-width: 320px;
+            margin-top: 10px;
+        }
+
+        .month-btn {
+            padding: 11px 14px;
+            border-radius: 12px;
+            font-size: 14px;
+            font-weight: 800;
+            background: rgba(255, 255, 255, 0.1);
+            color: #ffffff;
+            transition: background-color 0.15s ease, color 0.15s ease;
+        }
+
+        .month-btn.active {
+            background: var(--amber-500);
+            color: var(--navy-950);
+        }
+
+        .calc-result {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid var(--border-dark);
+            border-radius: var(--radius-md);
+            padding: 24px;
+        }
+
+        .calc-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 12px;
+            margin-bottom: 12px;
+            border-bottom: 1px solid var(--border-dark);
+            font-size: 14px;
+        }
+
+        .calc-row span:first-child {
+            color: #94a3b8;
+        }
+
+        .calc-monthly-box {
+            margin-top: 6px;
+            margin-bottom: 18px;
+        }
+
+        .calc-monthly-box small {
+            display: block;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #94a3b8;
+        }
+
+        .calc-monthly-val {
+            font-size: 26px;
+            font-weight: 900;
+            color: var(--amber-400);
+            margin-top: 4px;
+        }
+
+        /* Asosiy ariza bo'limi */
+        .apply-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 32px;
+            align-items: start;
+        }
+
+        @media (min-width: 960px) {
+            .apply-grid {
+                grid-template-columns: 5fr 7fr;
+                gap: 44px;
+            }
+        }
+
+        .info-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            margin-top: 20px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            background: var(--bg-surface);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-md);
+            padding: 16px;
+        }
+
+        .info-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .info-item h4 {
+            margin: 0;
+            font-size: 14px;
+            font-weight: 800;
+            color: var(--navy-900);
+        }
+
+        .info-item p, .info-item a {
+            margin: 3px 0 0;
+            display: block;
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        .apply-form-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-lg);
+            padding: 26px 22px;
+            box-shadow: var(--shadow-md);
+        }
+
+        @media (min-width: 640px) {
+            .apply-form-card {
+                padding: 36px;
+            }
+        }
+
+        .form-row-2 {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 16px;
+        }
+
+        @media (min-width: 640px) {
+            .form-row-2 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .choice-grid-3 {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 10px;
+        }
+
+        @media (min-width: 640px) {
+            .choice-grid-3 {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .choice-option {
+            cursor: pointer;
+            display: block;
+        }
+
+        .choice-option input {
+            position: absolute;
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .choice-box {
+            padding: 12px 10px;
+            border-radius: 12px;
+            border: 1.5px solid #cbd5e1;
+            background: #f8fafc;
+            text-align: center;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--navy-900);
+            transition: all 0.15s ease;
+        }
+
+        .choice-box small {
+            display: block;
+            font-size: 12px;
+            font-weight: 500;
+            color: var(--text-muted);
+            margin-top: 2px;
+        }
+
+        .choice-option input:checked + .choice-box {
+            border-color: var(--amber-500);
+            background: #fffbeb;
+            box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.25);
+        }
+
+        .form-notice {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background: #fffbeb;
+            border: 1px solid #fde68a;
+            color: #78350f;
+            padding: 12px 14px;
+            border-radius: 12px;
+            font-size: 13px;
+            margin-bottom: 20px;
+        }
+
+        /* Savol-javob (FAQ) */
+        .faq-wrap {
+            max-width: 820px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .faq-item {
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-md);
+            background: #f8fafc;
+            overflow: hidden;
+        }
+
+        .faq-btn {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            padding: 18px 20px;
+            text-align: left;
+            font-size: 16px;
+            font-weight: 800;
+            color: var(--navy-900);
+        }
+
+        .faq-btn:hover {
+            background: #f1f5f9;
+        }
+
+        .faq-chevron {
+            transition: transform 0.25s ease;
+            color: var(--amber-600);
+        }
+
+        .faq-item.open .faq-chevron {
+            transform: rotate(180deg);
+        }
+
+        .faq-body {
+            display: none;
+            padding: 4px 20px 18px;
+            font-size: 14px;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-light);
+        }
+
+        .faq-item.open .faq-body {
+            display: block;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--navy-950);
+            color: var(--text-light);
+            padding: 56px 0 32px;
+            border-top: 1px solid var(--border-dark);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 32px;
+            padding-bottom: 36px;
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        @media (min-width: 900px) {
+            .footer-grid {
+                grid-template-columns: 4fr 3fr 5fr;
+            }
+        }
+
+        .footer h4 {
+            margin: 0 0 14px;
+            font-size: 16px;
+            font-weight: 800;
+            color: #ffffff;
+        }
+
+        .footer-links {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+            font-size: 14px;
+            color: #94a3b8;
+        }
+
+        .footer-links a:hover {
+            color: var(--amber-400);
+        }
+
+        .footer-contact-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 14px;
+            margin-bottom: 10px;
+            color: #cbd5e1;
+        }
+
+        .map-card {
+            margin-top: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 14px 16px;
+            border-radius: 14px;
+            background: var(--navy-900);
+            border: 1px solid var(--border-dark);
+        }
+
+        .map-card:hover {
+            border-color: var(--amber-500);
+        }
+
+        .footer-bottom {
+            padding-top: 24px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 12px;
+            font-size: 12px;
+            color: #64748b;
+        }
+
+        /* Suzib yuruvchi tezkor tugmalar */
+        .floating-actions {
+            position: fixed;
+            right: 18px;
+            bottom: 18px;
+            z-index: 45;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .fab-btn {
+            width: 50px;
+            height: 50px;
+            border-radius: 999px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-md);
+            transition: transform 0.15s ease;
+        }
+
+        .fab-btn:hover {
+            transform: scale(1.07);
+        }
+
+        .fab-tg {
+            background: var(--sky-500);
+            color: #ffffff;
+        }
+
+        .fab-phone {
+            background: var(--amber-500);
+            color: var(--navy-950);
+        }
+
+        /* Tasdiqlash modali */
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            z-index: 60;
+            background: rgba(6, 11, 22, 0.78);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+        }
+
+        .modal-backdrop.open {
+            display: flex;
+        }
+
+        .modal-box {
+            position: relative;
+            width: 100%;
+            max-width: 460px;
+            background: var(--bg-surface);
+            color: var(--text-main);
+            border-radius: var(--radius-lg);
+            padding: 28px 22px;
+            text-align: center;
+            box-shadow: var(--shadow-lg);
+        }
+
+        @media (min-width: 640px) {
+            .modal-box {
+                padding: 32px;
+            }
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 14px;
+            right: 14px;
+            width: 34px;
+            height: 34px;
+            border-radius: 999px;
+            background: var(--bg-soft);
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+        }
+
+        .modal-success-icon {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 14px;
+            border-radius: 18px;
+            background: var(--emerald-100);
+            color: var(--emerald-600);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-box h3 {
+            margin: 0;
+            font-size: 22px;
+            font-weight: 900;
+            color: var(--navy-900);
+        }
+
+        .modal-box p.lead {
+            margin: 8px 0 0;
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        .modal-summary {
+            background: #f8fafc;
+            border: 1px solid var(--border-light);
+            border-radius: 14px;
+            padding: 14px;
+            margin: 18px 0;
+            text-align: left;
+            font-size: 13px;
+        }
+
+        .modal-summary-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 5px 0;
+        }
+
+        .modal-summary-row span:first-child {
+            color: var(--text-muted);
+        }
+
+        .modal-summary-row span:last-child {
+            font-weight: 800;
+            color: var(--navy-900);
+            text-align: right;
+        }
+
+        .modal-actions {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        @media (min-width: 500px) {
+            .modal-actions {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Yuqori aksiya banneri -->
+    <div class="promo-banner">
+        <div class="promo-banner-inner">
+            <span class="promo-badge">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M20 12v10H4V12M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/>
+                </svg>
+                Yangi yil aksiyasi
+            </span>
+            <span>2026-yil oxirigacha <strong>"B" toifa</strong> kurslari <u>5 500 000 so'm</u> + bo'lib to'lash imkoniyati!</span>
+            <a href="#ariza" class="promo-link">
+                Joy band qilish
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                    <path d="M5 12h14M13 5l7 7-7 7"/>
+                </svg>
+            </a>
+        </div>
+    </div>
+
+    <!-- Navigatsiya -->
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#" class="brand">
+                <div class="brand-logo">
+                    <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                        <circle cx="12" cy="12" r="9"/>
+                        <circle cx="12" cy="12" r="2.5"/>
+                        <path d="M12 14.5V21M9.6 10.6L3.6 8.2M14.4 10.6l6-2.4"/>
+                    </svg>
+                </div>
+                <div>
+                    <span class="brand-name">AVTOVAKIL</span>
+                    <span class="brand-sub">Shayxontohur filiali</span>
+                </div>
+            </a>
+
+            <nav class="nav-links" aria-label="Asosiy menyu">
+                <a href="#afzalliklar">Afzalliklar</a>
+                <a href="#tariflar">Guruhlar va Narxlar</a>
+                <a href="#kalkulyator">Bo'lib to'lash</a>
+                <a href="#savollar">Savol-javob</a>
+                <a href="#manzil">Manzil</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="tel:+998907751701" class="header-phone">
+                    <span>Bepul maslahat:</span>
+                    <strong>+998 90 775 17 01</strong>
+                </a>
+                <a href="#ariza" class="btn btn-amber">Kursga yozilish</a>
+            </div>
+
+            <button type="button" id="mobile-menu-btn" class="menu-toggle" aria-label="Menyuni ochish">
+                <svg id="menu-icon-open" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M3 6h18M3 12h18M3 18h18"/>
+                </svg>
+                <svg id="menu-icon-close" class="icon" style="display:none;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M18 6L6 18M6 6l12 12"/>
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="mobile-menu">
+            <a href="#afzalliklar" class="mobile-nav-link">Afzalliklar</a>
+            <a href="#tariflar" class="mobile-nav-link">Guruhlar va Narxlar</a>
+            <a href="#kalkulyator" class="mobile-nav-link">Bo'lib to'lash</a>
+            <a href="#savollar" class="mobile-nav-link">Savol-javob</a>
+            <a href="#manzil" class="mobile-nav-link">Manzil</a>
+            <div class="mobile-menu-cta">
+                <a href="tel:+998907751701" class="btn btn-telegram btn-full">+998 90 775 17 01</a>
+                <a href="#ariza" class="btn btn-amber btn-full mobile-nav-link">Kursga yozilish</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero qismi -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div>
+                <div class="location-pill">
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                        <path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/>
+                        <circle cx="12" cy="9.5" r="2.5"/>
+                    </svg>
+                    Shayxontohur tumani, Qurilish ko'chasi, 9
+                </div>
+
+                <h1>
+                    Birinchi urinishdayoq <span class="highlight">haydovchilik guvohnomasini</span> qo'lga kiriting!
+                </h1>
+
+                <p class="hero-desc">
+                    <strong>Avtovakil avtomaktabi</strong> (Shayxontohur filiali)da zamonaviy metodika asosida nazariy va <strong>25 ta amaliy</strong> mashg'ulotlarni o'ting. Ayol va erkak instruktorlar tanlovi hamda qulay grafik mavjud.
+                </p>
+
+                <div class="price-box">
+                    <div class="price-box-top">
+                        <div>
+                            <span class="promo-tag">Yangi yil maxsus taklifi • "B" toifa</span>
+                            <div class="price-row">
+                                <span class="price-new">5 500 000 <small>so'm</small></span>
+                                <span class="price-old">6 800 000 so'm</span>
+                            </div>
+                        </div>
+                        <div class="installment-pill">
+                            <span>To'lov turi</span>
+                            <strong>Bo'lib to'lash bor</strong>
+                        </div>
+                    </div>
+                    <p class="price-note">
+                        <svg class="icon icon-sm" style="color:#fbbf24;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                            <circle cx="12" cy="12" r="9"/>
+                            <path d="M12 7v5l3 2"/>
+                        </svg>
+                        Chegirmali narx 2026-yil oxirigacha ro'yxatdan o'tgan o'quvchilar uchun amal qiladi.
+                    </p>
+                </div>
+
+                <div class="hero-cta-group">
+                    <a href="#ariza" class="btn btn-amber btn-lg">
+                        <span>Joyni band qilish</span>
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                            <path d="M5 12h14M13 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                    <a href="https://t.me/jasurbek_0623" target="_blank" rel="noopener noreferrer" class="btn btn-telegram btn-lg">
+                        <svg class="icon" style="color:#38bdf8;" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M21.4 3.6a1.5 1.5 0 0 0-1.6-.2L2.8 10.3a1.5 1.5 0 0 0 .1 2.8l4.3 1.4 1.6 5.1a1.5 1.5 0 0 0 2.5.6l2.4-2.4 4.4 3.2a1.5 1.5 0 0 0 2.4-.9l2.6-16.2a1.5 1.5 0 0 0-.4-1.3zm-3.2 4.1-7.8 7-.3 3.4-1.2-3.8 9.6-6.6z"/>
+                        </svg>
+                        <span>Telegram: @jasurbek_0623</span>
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <div class="hero-stat-val" style="color:var(--amber-400);">25 ta</div>
+                        <div class="hero-stat-lbl">Amaliy mashg'ulot</div>
+                    </div>
+                    <div>
+                        <div class="hero-stat-val" style="color:#ffffff;">1-urinish</div>
+                        <div class="hero-stat-lbl">Imtihonga tayyorgarlik</div>
+                    </div>
+                    <div>
+                        <div class="hero-stat-val" style="color:#6ee7b7;">Qulay</div>
+                        <div class="hero-stat-lbl">Guruh va instruktor</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tezkor ariza kartasi -->
+            <div class="hero-card">
+                <div class="card-badge">Bepul maslahat</div>
+                <h2>Chegirmali narxni band qiling</h2>
+                <p class="sub">Ma'lumotlaringizni qoldiring, mutaxassisimiz tez orada bog'lanadi.</p>
+
+                <form id="hero-form">
+                    <div class="form-group">
+                        <label for="hero-name" class="form-label">Ismingiz</label>
+                        <div class="input-wrap">
+                            <span class="input-icon">
+                                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <circle cx="12" cy="8" r="4"/>
+                                    <path d="M4 20a8 8 0 0 1 16 0"/>
+                                </svg>
+                            </span>
+                            <input type="text" id="hero-name" required placeholder="Masalan: Jasurbek" class="form-control has-icon">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="hero-phone" class="form-label">Telefon raqamingiz</label>
+                        <div class="input-wrap">
+                            <span class="input-icon">
+                                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.7a16 16 0 0 0 6.3 6.3l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2.2z"/>
+                                </svg>
+                            </span>
+                            <input type="tel" id="hero-phone" required value="+998 " placeholder="+998 90 775 17 01" class="form-control has-icon">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="hero-schedule" class="form-label">Qulay guruh vaqti</label>
+                        <select id="hero-schedule" class="form-control">
+                            <option value="Ertalabki guruh (09:00 – 11:00)">Ertalabki guruh (09:00 – 11:00)</option>
+                            <option value="Kunduzgi guruh (14:00 – 16:00)">Kunduzgi guruh (14:00 – 16:00)</option>
+                            <option value="Kechki guruh (19:00 – 21:00)">Kechki guruh (19:00 – 21:00)</option>
+                            <option value="Tezkor / Ekspress guruh">Tezkor / Ekspress guruh</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-navy btn-lg btn-full">
+                        <span>5 500 000 so'm narxni band qilish</span>
+                        <svg class="icon" style="color:var(--amber-400);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                            <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                        </svg>
+                    </button>
+                </form>
+
+                <div class="hero-card-foot">
+                    <span>Shayxontohur, Qurilish ko'chasi, 9</span>
+                    <a href="tel:+998907751701">+998 90 775 17 01</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Afzalliklar -->
+    <section id="afzalliklar" class="section section-white">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">Bizning ustunliklarimiz</span>
+                <h2 class="section-title">Nega aynan Avtovakil avtomaktabi?</h2>
+                <p class="section-sub">Shayxontohur filialida "B" toifa haydovchilik guvohnomasiga tayyorlov amaliyot, qulay jadval va ishonchli metodika asosida olib boriladi.</p>
+            </div>
+
+            <div class="grid-4">
+                <div class="feature-card">
+                    <div class="feature-icon" style="background:#fef3c7; color:#d97706;">
+                        <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                            <path d="M5 17h14v-5l-2-4H7L5 12v5z"/>
+                            <circle cx="7.5" cy="17" r="2"/>
+                            <circle cx="16.5" cy="17" r="2"/>
+                        </svg>
+                    </div>
+                    <h3>25 ta amaliy mashg'ulot</h3>
+                    <p>Avtodrom va shahar ko'chalarida 25 ta amaliy haydash darsi orqali rulda erkin harakatlanish ko'nikmasi shakllantiriladi.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon" style="background:#ffe4e6; color:#e11d48;">
+                        <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3>Ayol va erkak instruktorlar</h3>
+                    <p>O'quvchilar o'z qulayligiga ko'ra tajribali ayol instruktor yoki erkak instruktor tanlash imkoniyatiga ega.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon" style="background:#d1fae5; color:#059669;">
+                        <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                            <path d="M12 15l-3.5 2 1-4L6 10l4-.3L12 6l2 3.7 4 .3-3.5 3 1 4z"/>
+                            <circle cx="12" cy="12" r="9"/>
+                        </svg>
+                    </div>
+                    <h3>1-urinishda imtihon</h3>
+                    <p>Nazariy test bazasi va amaliy avtodrom mashqlari bo'yicha puxta tayyorgarlik imtihondan ilk urinishda o'tishga yordam beradi.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon" style="background:#dbeafe; color:#2563eb;">
+                        <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                            <rect x="3" y="4" width="18" height="18" rx="3"/>
+                            <path d="M16 2v4M8 2v4M3 10h18"/>
+                        </svg>
+                    </div>
+                    <h3>Qulay grafik</h3>
+                    <p>Ertalabki, kunduzgi, kechki hamda tezkor/ekspress guruhlar ish yoki o'qish rejangizga moslab tanlanadi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guruhlar va Tariflar -->
+    <section id="tariflar" class="section section-soft">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">Yangi yil aksiyasi • 2026-yil oxirigacha</span>
+                <h2 class="section-title">Guruhlar va O'quv Tariflari</h2>
+                <p class="section-sub">"B" toifa kursi odatiy 6 800 000 so'm o'rniga aksiya davomida <strong>5 500 000 so'm</strong> hamda bo'lib to'lash imkoniyati bilan taklif etiladi.</p>
+            </div>
+
+            <div class="grid-3">
+                <!-- Ertalabki guruh -->
+                <div class="plan-card">
+                    <div>
+                        <div class="plan-top">
+                            <span class="plan-badge" style="background:#fef3c7; color:#b45309;">Ertalabki guruh</span>
+                            <svg class="icon" style="color:#d97706;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <path d="M17 8h1a4 4 0 1 1 0 8h-1M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8zM6 2v3M10 2v3M14 2v3"/>
+                            </svg>
+                        </div>
+                        <h3>Ertalabki ta'lim</h3>
+                        <p class="plan-desc">Kunning birinchi yarmida dars o'tishni xohlovchilar uchun.</p>
+
+                        <div class="plan-price-block">
+                            <div class="price-old">6 800 000 so'm</div>
+                            <div class="plan-amount">5 500 000 <small>so'm</small></div>
+                            <span class="installment-tag">Bo'lib to'lash imkoniyati bor</span>
+                        </div>
+
+                        <ul class="plan-list">
+                            <li>
+                                <svg class="icon icon-sm" style="color:#059669; margin-top:2px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <path d="M20 6L9 17l-5-5"/>
+                                </svg>
+                                <span><strong>Dars vaqti:</strong> 09:00 – 11:00</span>
+                            </li>
+                            <li>
+                                <svg class="icon icon-sm" style="color:#059669; margin-top:2px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <path d="M20 6L9 17l-5-5"/>
+                                </svg>
+                                <span><strong>25 ta</strong> amaliy mashg'ulot</span>
+                            </li>
+                            <li>
+                                <svg class="icon icon-sm" style="color:#059669; margin-top:2px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <path d="M20 6L9 17l-5-5"/>
+                                </svg>
+                                <span>Ayol va erkak instruktor tanlovi</span>
+                            </li>
+                            <li>
+                                <svg class="icon icon-sm" style="color:#059669; margin-top:2px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <path d="M20 6L9 17l-5-5"/>
+                                </svg>
+                                <span>1-urinishda imtihonga tayyorgarlik</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button type="button" onclick="selectSchedule('Ertalabki guruh (09:00 – 11:00)')" class="btn btn-light-soft btn-full">
+                        Ertalabki guruhni tanlash
+                    </button>
+                </div>
+
+                <!-- Kechki guruh (Asosiy tavsiya) -->
+                <div class="plan-card featured">
+                    <div class="popular-ribbon">Eng qulay grafik</div>
+                    <div>
+                        <div class="plan-top">
+                            <span class="plan-badge" style="background:rgba(245,158,11,0.2); color:#fbbf24;">Kechki guruh</span>
+                            <svg class="icon" style="color:#fbbf24;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+                            </svg>
+                        </div>
+                        <h3>Kechki ta'lim</h3>
+                        <p class="plan-desc">Ishdan yoki kunduzgi yumushlardan keyin qatnashish uchun.</p>
+
+                        <div class="plan-price-block">
+                            <div class="price-old">6 800 000 so'm</div>
+                            <div class="plan-amount">5 500 000 <small>so'm</small></div>
+                            <span class="installment-tag">Bo'lib to'lash imkoniyati bor</span>
+                        </div>
+
+                        <ul class="plan-list">
+                            <li>
+                                <svg class="icon icon-sm" style="color:#fbbf24; margin-top:2px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <path d="M20 6L9 17l-5-5"/>
+                                </svg>
+                                <span><strong>Dars vaqti:</strong> 19:00 – 21:00</span>
+                            </li>
+                            <li>
+                                <svg class="icon icon-sm" style="color:#fbbf24; margin-top:2px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <path d="M20 6L9 17l-5-5"/>
+                                </svg>
+                                <span><strong>25 ta</strong> amaliy mashg'ulot</span>
+                            </li>
+                            <li>
+                                <svg class="icon icon-sm" style="color:#fbbf24; margin-top:2px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <path d="M20 6L9 17l-5-5"/>
+                                </svg>
+                                <span>Ayol va erkak instruktor tanlovi</span>
+                            </li>
+                            <li>
+                                <svg class="icon icon-sm" style="color:#fbbf24; margin-top:2px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <path d="M20 6L9 17l-5-5"/>
+                                </svg>
+                                <span>1-urinishda imtihonga tayyorgarlik</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button type="button" onclick="selectSchedule('Kechki guruh (19:00 – 21:00)')" class="btn btn-amber btn-lg btn-full">
+                        Kechki guruhga yozilish
+                    </button>
+                </div>
+
+                <!-- Kunduzgi guruh -->
+                <div class="plan-card">
+                    <div>
+                        <div class="plan-top">
+                            <span class="plan-badge" style="background:#dbeafe; color:#1d4ed8;">Kunduzgi guruh</span>
+                            <svg class="icon" style="color:#2563eb;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <circle cx="12" cy="12" r="4"/>
+                                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+                            </svg>
+                        </div>
+                        <h3>Kunduzgi ta'lim</h3>
+                        <p class="plan-desc">Kunduzgi vaqtda o'qishni istagan talabalar va boshqalar uchun.</p>
+
+                        <div class="plan-price-block">
+                            <div class="price-old">6 800 000 so'm</div>
+                            <div class="plan-amount">5 500 000 <small>so'm</small></div>
+                            <span class="installment-tag">Bo'lib to'lash imkoniyati bor</span>
+                        </div>
+
+                        <ul class="plan-list">
+                            <li>
+                                <svg class="icon icon-sm" style="color:#059669; margin-top:2px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <path d="M20 6L9 17l-5-5"/>
+                                </svg>
+                                <span><strong>Dars vaqti:</strong> 14:00 – 16:00</span>
+                            </li>
+                            <li>
+                                <svg class="icon icon-sm" style="color:#059669; margin-top:2px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <path d="M20 6L9 17l-5-5"/>
+                                </svg>
+                                <span><strong>25 ta</strong> amaliy mashg'ulot</span>
+                            </li>
+                            <li>
+                                <svg class="icon icon-sm" style="color:#059669; margin-top:2px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <path d="M20 6L9 17l-5-5"/>
+                                </svg>
+                                <span>Ayol va erkak instruktor tanlovi</span>
+                            </li>
+                            <li>
+                                <svg class="icon icon-sm" style="color:#059669; margin-top:2px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <path d="M20 6L9 17l-5-5"/>
+                                </svg>
+                                <span>1-urinishda imtihonga tayyorgarlik</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button type="button" onclick="selectSchedule('Kunduzgi guruh (14:00 – 16:00)')" class="btn btn-light-soft btn-full">
+                        Kunduzgi guruhni tanlash
+                    </button>
+                </div>
+            </div>
+
+            <!-- Tezkor / Ekspress guruh varianti -->
+            <div class="express-banner">
+                <div>
+                    <h4>Tezkor / Ekspress guruh varianti ham mavjud</h4>
+                    <p>Agar jadval yoki tezkor boshlash bo'yicha individual maslahat kerak bo'lsa, menejerimiz bilan aniqlashtirishingiz mumkin.</p>
+                </div>
+                <button type="button" onclick="selectSchedule('Tezkor / Ekspress guruh')" class="btn btn-amber">
+                    Tezkor guruh bo'yicha so'rash
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bo'lib to'lash kalkulyatori -->
+    <section id="kalkulyator" class="section section-white">
+        <div class="container">
+            <div class="calc-box">
+                <div class="calc-grid">
+                    <div>
+                        <span class="location-pill">Bo'lib to'lash kalkulyatori</span>
+                        <h2>Boshlang'ich va oylik to'lovni hisoblang</h2>
+                        <p>Aksiya narxi <strong>5 500 000 so'm</strong> asosida boshlang'ich to'lov va bo'lib to'lash muddatini tanlab, taxminiy oylik to'lovni ko'ring.</p>
+
+                        <div class="slider-header">
+                            <span>Boshlang'ich to'lov:</span>
+                            <span id="downpayment-display" class="slider-val">2 000 000 so'm</span>
+                        </div>
+                        <input type="range" id="downpayment-slider" class="calc-slider" min="1500000" max="4500000" step="250000" value="2000000">
+                        <div class="slider-scale">
+                            <span>1 500 000 so'm</span>
+                            <span>3 000 000 so'm</span>
+                            <span>4 500 000 so'm</span>
+                        </div>
+
+                        <div style="margin-top:20px;">
+                            <span style="font-size:14px; font-weight:700; color:#e2e8f0;">Bo'lib to'lash muddati:</span>
+                            <div class="months-group">
+                                <button type="button" id="btn-2m" onclick="setMonths(2)" class="month-btn active">2 oyga bo'lish</button>
+                                <button type="button" id="btn-3m" onclick="setMonths(3)" class="month-btn">3 oyga bo'lish</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="calc-result">
+                        <div class="calc-row">
+                            <span>Aksiya bo'yicha jami narx:</span>
+                            <strong>5 500 000 so'm</strong>
+                        </div>
+                        <div class="calc-row">
+                            <span>Boshlang'ich to'lov:</span>
+                            <strong id="calc-initial" style="color:#6ee7b7;">2 000 000 so'm</strong>
+                        </div>
+                        <div class="calc-row">
+                            <span>Qolgan summa:</span>
+                            <strong id="calc-remaining">3 500 000 so'm</strong>
+                        </div>
+                        <div class="calc-monthly-box">
+                            <small>Oylik to'lov (<span id="calc-months-label">2 oy</span>):</small>
+                            <div id="calc-monthly" class="calc-monthly-val">1 750 000 so'm / oy</div>
+                        </div>
+                        <a href="#ariza" class="btn btn-amber btn-full">Shu shartlar bilan yozilish</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Asosiy ariza formasi -->
+    <section id="ariza" class="section section-soft">
+        <div class="container">
+            <div class="apply-grid">
+                <div>
+                    <span class="eyebrow">Ro'yxatdan o'tish</span>
+                    <h2 class="section-title">Kursga ariza qoldiring</h2>
+                    <p class="section-sub">2026-yil oxirigacha <strong>5 500 000 so'm</strong> aksiyali narx va bo'lib to'lash imkoniyati bilan joy band qiling.</p>
+
+                    <div class="info-list">
+                        <div class="info-item">
+                            <div class="info-icon" style="background:#fef3c7; color:#d97706;">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/>
+                                    <circle cx="12" cy="9.5" r="2.5"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Manzil</h4>
+                                <p>Toshkent shahri, Shayxontohur tumani, Qurilish ko'chasi, 9</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon" style="background:#d1fae5; color:#059669;">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.7a16 16 0 0 0 6.3 6.3l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2.2z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Telefon</h4>
+                                <a href="tel:+998907751701" style="font-weight:800; color:var(--navy-900);">+998 90 775 17 01</a>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon" style="background:#e0f2fe; color:#0284c7;">
+                                <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M21.4 3.6a1.5 1.5 0 0 0-1.6-.2L2.8 10.3a1.5 1.5 0 0 0 .1 2.8l4.3 1.4 1.6 5.1a1.5 1.5 0 0 0 2.5.6l2.4-2.4 4.4 3.2a1.5 1.5 0 0 0 2.4-.9l2.6-16.2a1.5 1.5 0 0 0-.4-1.3zm-3.2 4.1-7.8 7-.3 3.4-1.2-3.8 9.6-6.6z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Telegram</h4>
+                                <a href="https://t.me/jasurbek_0623" target="_blank" rel="noopener noreferrer" style="font-weight:800; color:#0284c7;">@jasurbek_0623 (t.me/jasurbek_0623)</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="apply-form-card">
+                    <form id="main-enrollment-form">
+                        <div class="form-row-2">
+                            <div class="form-group">
+                                <label for="full-name" class="form-label-lg">Ism va familiyangiz *</label>
+                                <input type="text" id="full-name" required placeholder="Ismingizni kiriting" class="form-control">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone-number" class="form-label-lg">Telefon raqamingiz *</label>
+                                <input type="tel" id="phone-number" required value="+998 " placeholder="+998 90 775 17 01" class="form-control">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <span class="form-label-lg">Guruhni tanlang *</span>
+                            <div class="choice-grid-3">
+                                <label class="choice-option">
+                                    <input type="radio" name="schedule" value="Ertalabki guruh (09:00 – 11:00)" checked>
+                                    <div class="choice-box">
+                                        Ertalabki
+                                        <small>09:00 – 11:00</small>
+                                    </div>
+                                </label>
+                                <label class="choice-option">
+                                    <input type="radio" name="schedule" value="Kunduzgi guruh (14:00 – 16:00)">
+                                    <div class="choice-box">
+                                        Kunduzgi
+                                        <small>14:00 – 16:00</small>
+                                    </div>
+                                </label>
+                                <label class="choice-option">
+                                    <input type="radio" name="schedule" value="Kechki guruh (19:00 – 21:00)">
+                                    <div class="choice-box">
+                                        Kechki
+                                        <small>19:00 – 21:00</small>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <span class="form-label-lg">Instruktor tanlovi *</span>
+                            <div class="choice-grid-3">
+                                <label class="choice-option">
+                                    <input type="radio" name="instructor" value="Farqi yo'q" checked>
+                                    <div class="choice-box">Farqi yo'q</div>
+                                </label>
+                                <label class="choice-option">
+                                    <input type="radio" name="instructor" value="Ayol instruktor">
+                                    <div class="choice-box">Ayol instruktor</div>
+                                </label>
+                                <label class="choice-option">
+                                    <input type="radio" name="instructor" value="Erkak instruktor">
+                                    <div class="choice-box">Erkak instruktor</div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-notice">
+                            <svg class="icon" style="color:#d97706;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/>
+                                <circle cx="7" cy="7" r="1.5"/>
+                            </svg>
+                            <span>Ariza yuborilganda <strong>5 500 000 so'm</strong> aksiyali narx uchun tayyor xabar shakllantiriladi va <strong>@jasurbek_0623</strong> ga yuborish imkoni ochiladi.</span>
+                        </div>
+
+                        <button type="submit" class="btn btn-amber btn-lg btn-full">
+                            <span>Arizani tasdiqlash</span>
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                                <path d="M20 6L9 17l-5-5"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Savol-javoblar -->
+    <section id="savollar" class="section section-white">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">Ko'p beriladigan savollar</span>
+                <h2 class="section-title">Savol-javoblar</h2>
+            </div>
+
+            <div class="faq-wrap">
+                <div class="faq-item open">
+                    <button type="button" class="faq-btn">
+                        <span>2026-yil oxirigacha amal qiladigan aksiyada narx qancha?</span>
+                        <svg class="icon faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                            <path d="M6 9l6 6 6-6"/>
+                        </svg>
+                    </button>
+                    <div class="faq-body">
+                        Yangi yil aksiyasi doirasida "B" toifa kurslari odatiy 6 800 000 so'm o'rniga <strong>5 500 000 so'm</strong> qilib belgilangan va bo'lib to'lash imkoniyati mavjud.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-btn">
+                        <span>Guruh darslari qaysi vaqtlarda o'tiladi?</span>
+                        <svg class="icon faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                            <path d="M6 9l6 6 6-6"/>
+                        </svg>
+                    </button>
+                    <div class="faq-body">
+                        Ertalabki guruh <strong>09:00 – 11:00</strong>, kunduzgi guruh <strong>14:00 – 16:00</strong>, kechki guruh esa <strong>19:00 – 21:00</strong> oralig'ida tashkil etiladi. Shuningdek, tezkor/ekspress variant bo'yicha ham murojaat qilishingiz mumkin.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-btn">
+                        <span>Nechta amaliy mashg'ulot beriladi va ayol instruktor tanlash mumkinmi?</span>
+                        <svg class="icon faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                            <path d="M6 9l6 6 6-6"/>
+                        </svg>
+                    </button>
+                    <div class="faq-body">
+                        Kurs davomida <strong>25 ta amaliy mashg'ulot</strong> o'tkaziladi. Xohishingizga ko'ra ayol yoki erkak instruktor biriktiriladi.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer va Manzil -->
+    <footer id="manzil" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="brand" style="margin-bottom:14px;">
+                        <div class="brand-logo">
+                            <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <circle cx="12" cy="12" r="9"/>
+                                <circle cx="12" cy="12" r="2.5"/>
+                                <path d="M12 14.5V21M9.6 10.6L3.6 8.2M14.4 10.6l6-2.4"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="brand-name">AVTOVAKIL</span>
+                            <span class="brand-sub">Shayxontohur filiali</span>
+                        </div>
+                    </div>
+                    <p style="margin:0 0 16px; font-size:14px; color:#94a3b8;">
+                        Avtovakil avtomaktabi — Toshkent shahri, Shayxontohur tumani, Qurilish ko'chasi, 9.
+                    </p>
+                    <div style="display:flex; flex-wrap:wrap; gap:10px;">
+                        <a href="https://t.me/jasurbek_0623" target="_blank" rel="noopener noreferrer" class="btn btn-telegram">@jasurbek_0623</a>
+                        <a href="tel:+998907751701" class="btn btn-amber">+998 90 775 17 01</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4>Bo'limlar</h4>
+                    <ul class="footer-links">
+                        <li><a href="#afzalliklar">Afzalliklar</a></li>
+                        <li><a href="#tariflar">Guruhlar va Narxlar</a></li>
+                        <li><a href="#kalkulyator">Bo'lib to'lash kalkulyatori</a></li>
+                        <li><a href="#ariza">Kursga ariza</a></li>
+                        <li><a href="#savollar">Savol-javoblar</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Manzil va Aloqa</h4>
+                    <div class="footer-contact-row">
+                        <svg class="icon icon-sm" style="color:var(--amber-400); margin-top:3px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                            <path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/>
+                            <circle cx="12" cy="9.5" r="2.5"/>
+                        </svg>
+                        <span>Shayxontohur tumani, Qurilish ko'chasi, 9</span>
+                    </div>
+                    <div class="footer-contact-row">
+                        <svg class="icon icon-sm" style="color:var(--amber-400); margin-top:3px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                            <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.7a16 16 0 0 0 6.3 6.3l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2.2z"/>
+                        </svg>
+                        <a href="tel:+998907751701" style="font-weight:800; color:#ffffff;">+998 90 775 17 01</a>
+                    </div>
+                    <div class="footer-contact-row">
+                        <svg class="icon icon-sm" style="color:#38bdf8; margin-top:3px;" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M21.4 3.6a1.5 1.5 0 0 0-1.6-.2L2.8 10.3a1.5 1.5 0 0 0 .1 2.8l4.3 1.4 1.6 5.1a1.5 1.5 0 0 0 2.5.6l2.4-2.4 4.4 3.2a1.5 1.5 0 0 0 2.4-.9l2.6-16.2a1.5 1.5 0 0 0-.4-1.3zm-3.2 4.1-7.8 7-.3 3.4-1.2-3.8 9.6-6.6z"/>
+                        </svg>
+                        <a href="https://t.me/jasurbek_0623" target="_blank" rel="noopener noreferrer" style="color:#38bdf8; font-weight:700;">t.me/jasurbek_0623</a>
+                    </div>
+
+                    <a href="https://yandex.uz/maps/?text=Toshkent%20shahri%2C%20Shayxontohur%20tumani%2C%20Qurilish%20ko%27chasi%2C%209" target="_blank" rel="noopener noreferrer" class="map-card">
+                        <div>
+                            <div style="font-size:14px; font-weight:800; color:#ffffff;">Xaritada ochish</div>
+                            <div style="font-size:12px; color:#94a3b8;">Shayxontohur tumani, Qurilish ko'chasi, 9</div>
+                        </div>
+                        <svg class="icon" style="color:var(--amber-400);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© 2026 Avtovakil avtomaktabi (Shayxontohur filiali).</span>
+                <span>"B" toifa • Yangi yil aksiyasi: 5 500 000 so'm</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Suzib yuruvchi tezkor tugmalar -->
+    <div class="floating-actions">
+        <a href="https://t.me/jasurbek_0623" target="_blank" rel="noopener noreferrer" class="fab-btn fab-tg" aria-label="Telegram @jasurbek_0623">
+            <svg class="icon icon-lg" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M21.4 3.6a1.5 1.5 0 0 0-1.6-.2L2.8 10.3a1.5 1.5 0 0 0 .1 2.8l4.3 1.4 1.6 5.1a1.5 1.5 0 0 0 2.5.6l2.4-2.4 4.4 3.2a1.5 1.5 0 0 0 2.4-.9l2.6-16.2a1.5 1.5 0 0 0-.4-1.3zm-3.2 4.1-7.8 7-.3 3.4-1.2-3.8 9.6-6.6z"/>
+            </svg>
+        </a>
+        <a href="tel:+998907751701" class="fab-btn fab-phone" aria-label="Qo'ng'iroq qilish +998 90 775 17 01">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.7a16 16 0 0 0 6.3 6.3l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2.2z"/>
+            </svg>
+        </a>
+    </div>
+
+    <!-- Tasdiqlash modali -->
+    <div id="confirmation-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-box">
+            <button type="button" id="close-modal-btn" class="modal-close" aria-label="Yopish">✕</button>
+
+            <div class="modal-success-icon">
+                <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6">
+                    <path d="M20 6L9 17l-5-5"/>
+                </svg>
+            </div>
+
+            <h3 id="modal-title">Arizangiz tayyorlandi!</h3>
+            <p class="lead">
+                Hurmatli <strong id="modal-user-name">Mijoz</strong>, <strong id="modal-user-phone"></strong> raqami va <strong>5 500 000 so'm</strong> aksiyali narx bo'yicha ma'lumotlar tayyorlandi.
+            </p>
+
+            <div class="modal-summary">
+                <div class="modal-summary-row">
+                    <span>Guruh:</span>
+                    <span id="modal-schedule">Ertalabki guruh (09:00 – 11:00)</span>
+                </div>
+                <div class="modal-summary-row">
+                    <span>Instruktor:</span>
+                    <span id="modal-instructor">Farqi yo'q</span>
+                </div>
+                <div class="modal-summary-row">
+                    <span>Manzil:</span>
+                    <span>Shayxontohur, Qurilish ko'chasi, 9</span>
+                </div>
+            </div>
+
+            <div class="modal-actions">
+                <a id="modal-tg-link" href="https://t.me/jasurbek_0623" target="_blank" rel="noopener noreferrer" class="btn btn-navy btn-full" style="background:var(--sky-500); color:#ffffff;">
+                    Telegram @jasurbek_0623
+                </a>
+                <a href="tel:+998907751701" class="btn btn-navy btn-full">
+                    +998 90 775 17 01
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ichki JavaScript -->
+    <script>
+        (function () {
+            // Telegram WebApp mavjudligini xavfsiz tekshirish (oddiy brauzerda xato bermaydi)
+            try {
+                if (window.Telegram && window.Telegram.WebApp) {
+                    const tg = window.Telegram.WebApp;
+                    tg.ready();
+                    if (typeof tg.expand === 'function') {
+                        tg.expand();
+                    }
+                    const tgUser = tg.initDataUnsafe && tg.initDataUnsafe.user;
+                    if (tgUser && tgUser.first_name) {
+                        const heroNameEl = document.getElementById('hero-name');
+                        const fullNameEl = document.getElementById('full-name');
+                        if (heroNameEl && !heroNameEl.value) heroNameEl.value = tgUser.first_name;
+                        if (fullNameEl && !fullNameEl.value) {
+                            fullNameEl.value = [tgUser.first_name, tgUser.last_name].filter(Boolean).join(' ');
+                        }
+                    }
+                }
+            } catch (err) {
+                // Telegram tashqarisida xavfsiz davom etadi
+            }
+
+            // Mobil menyu
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const openIcon = document.getElementById('menu-icon-open');
+            const closeIcon = document.getElementById('menu-icon-close');
+
+            if (menuBtn && mobileMenu) {
+                menuBtn.addEventListener('click', function () {
+                    const isOpen = mobileMenu.classList.toggle('open');
+                    openIcon.style.display = isOpen ? 'none' : 'inline-block';
+                    closeIcon.style.display = isOpen ? 'inline-block' : 'none';
+                });
+
+                document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+                    link.addEventListener('click', function () {
+                        mobileMenu.classList.remove('open');
+                        openIcon.style.display = 'inline-block';
+                        closeIcon.style.display = 'none';
+                    });
+                });
+            }
+
+            // FAQ akkordeoni
+            document.querySelectorAll('.faq-btn').forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    const item = btn.closest('.faq-item');
+                    if (item) {
+                        item.classList.toggle('open');
+                    }
+                });
+            });
+
+            // Bo'lib to'lash kalkulyatori (aksiya narxi: 5 500 000 so'm)
+            const totalPrice = 5500000;
+            let months = 2;
+            const slider = document.getElementById('downpayment-slider');
+            const displayEl = document.getElementById('downpayment-display');
+            const initialEl = document.getElementById('calc-initial');
+            const remainingEl = document.getElementById('calc-remaining');
+            const monthlyEl = document.getElementById('calc-monthly');
+            const monthsLabelEl = document.getElementById('calc-months-label');
+
+            function formatSum(value) {
+                return Math.round(value).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + " so'm";
+            }
+
+            function recalc() {
+                if (!slider) return;
+                const downpayment = parseInt(slider.value, 10) || 2000000;
+                const remaining = Math.max(0, totalPrice - downpayment);
+                const monthly = remaining / months;
+
+                if (displayEl) displayEl.textContent = formatSum(downpayment);
+                if (initialEl) initialEl.textContent = formatSum(downpayment);
+                if (remainingEl) remainingEl.textContent = formatSum(remaining);
+                if (monthsLabelEl) monthsLabelEl.textContent = months + ' oy';
+                if (monthlyEl) monthlyEl.textContent = formatSum(monthly) + ' / oy';
+            }
+
+            if (slider) {
+                slider.addEventListener('input', recalc);
+                recalc();
+            }
+
+            window.setMonths = function (m) {
+                months = m === 3 ? 3 : 2;
+                const btn2 = document.getElementById('btn-2m');
+                const btn3 = document.getElementById('btn-3m');
+                if (btn2) btn2.classList.toggle('active', months === 2);
+                if (btn3) btn3.classList.toggle('active', months === 3);
+                recalc();
+            };
+
+            // Guruh tanlash va ariza formaga o'tish
+            window.selectSchedule = function (scheduleLabel) {
+                const radios = document.querySelectorAll('input[name="schedule"]');
+                let matched = false;
+                radios.forEach(function (radio) {
+                    if (radio.value === scheduleLabel) {
+                        radio.checked = true;
+                        matched = true;
+                    }
+                });
+
+                const heroSelect = document.getElementById('hero-schedule');
+                if (heroSelect) {
+                    for (let i = 0; i < heroSelect.options.length; i++) {
+                        if (heroSelect.options[i].value === scheduleLabel) {
+                            heroSelect.selectedIndex = i;
+                            break;
+                        }
+                    }
+                }
+
+                if (!matched && radios.length > 0) {
+                    radios[0].checked = true;
+                }
+
+                const target = document.getElementById('ariza');
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            };
+
+            // Modal va ariza yuborish
+            const modal = document.getElementById('confirmation-modal');
+            const closeModalBtn = document.getElementById('close-modal-btn');
+
+            function openModal(name, phone, schedule, instructor) {
+                document.getElementById('modal-user-name').textContent = name;
+                document.getElementById('modal-user-phone').textContent = phone;
+                document.getElementById('modal-schedule').textContent = schedule;
+                document.getElementById('modal-instructor').textContent = instructor;
+
+                const text = [
+                    "Assalomu alaykum! Avtovakil avtomaktabiga (Shayxontohur filiali) ariza qoldirmoqchiman.",
+                    "Ism: " + name,
+                    "Telefon: " + phone,
+                    "Guruh: " + schedule,
+                    "Instruktor: " + instructor,
+                    "Tarif: Yangi yil aksiyasi (5 500 000 so'm, bo'lib to'lash imkoniyati bor)"
+                ].join("\n");
+
+                const tgLink = document.getElementById('modal-tg-link');
+                if (tgLink) {
+                    tgLink.href = "https://t.me/jasurbek_0623?text=" + encodeURIComponent(text);
+                }
+
+                if (modal) {
+                    modal.classList.add('open');
+                }
+            }
+
+            if (closeModalBtn && modal) {
+                closeModalBtn.addEventListener('click', function () {
+                    modal.classList.remove('open');
+                });
+
+                modal.addEventListener('click', function (e) {
+                    if (e.target === modal) {
+                        modal.classList.remove('open');
+                    }
+                });
+            }
+
+            const heroForm = document.getElementById('hero-form');
+            if (heroForm) {
+                heroForm.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    const name = document.getElementById('hero-name').value.trim();
+                    const phone = document.getElementById('hero-phone').value.trim();
+                    const schedule = document.getElementById('hero-schedule').value;
+                    if (name && phone) {
+                        openModal(name, phone, schedule, "Aniqlashtiriladi");
+                        heroForm.reset();
+                        document.getElementById('hero-phone').value = '+998 ';
+                    }
+                });
+            }
+
+            const mainForm = document.getElementById('main-enrollment-form');
+            if (mainForm) {
+                mainForm.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    const name = document.getElementById('full-name').value.trim();
+                    const phone = document.getElementById('phone-number').value.trim();
+                    const checkedSchedule = document.querySelector('input[name="schedule"]:checked');
+                    const checkedInstructor = document.querySelector('input[name="instructor"]:checked');
+                    const schedule = checkedSchedule ? checkedSchedule.value : "Ertalabki guruh (09:00 – 11:00)";
+                    const instructor = checkedInstructor ? checkedInstructor.value : "Farqi yo'q";
+
+                    if (name && phone) {
+                        openModal(name, phone, schedule, instructor);
+                        mainForm.reset();
+                        document.getElementById('phone-number').value = '+998 ';
+                    }
+                });
+            }
+        })();
+    </script>
+</body>
+</html>
